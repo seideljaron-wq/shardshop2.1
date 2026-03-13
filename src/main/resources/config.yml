@@ -1,0 +1,5 @@
+# ShardSystem Configuration
+admins: []
+discord-webhook-url: "YOUR_WEBHOOK_URL_HERE"
+shop:
+  items: []
